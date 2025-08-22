@@ -38,3 +38,5 @@ data/
 logs/
 *.log
 .cache/
+PokeInvesting_comments
+PokeInvesting_submissions
