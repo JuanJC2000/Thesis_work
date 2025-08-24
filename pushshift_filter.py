@@ -7,12 +7,12 @@ from pathlib import Path
 SUBMISSIONS_FILE = Path("PokeInvesting_submissions")
 COMMENTS_FILE = Path("PokeInvesting_comments")
 
-OUTPUT_SUBMISSIONS = Path("pokeinvesting_submissions_2023-06.jsonl")
-OUTPUT_COMMENTS = Path("pokeinvesting_comments_2023-06.jsonl")
+OUTPUT_SUBMISSIONS = Path("pokeinvesting_submissions_entire.jsonl")
+OUTPUT_COMMENTS = Path("pokeinvesting_comments_entire.jsonl")
 
 # === DATE RANGE (inclusive) ===
-START_DATE = datetime(2023, 6, 1)
-END_DATE = datetime(2023, 6, 30, 23, 59, 59)
+START_DATE = datetime(2020, 6, 1)
+END_DATE = datetime(2025, 8, 22, 23, 59, 59)
 
 def in_range(utc_timestamp: int) -> bool:
     """Check if the UTC timestamp falls in our date range."""
