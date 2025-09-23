@@ -2,8 +2,9 @@ import pandas as pd
 import re
 import unicodedata
 
-INPUT_CSV = r"./pokeinvesting_comments_2023-06_tidy.csv"
-OUTPUT_CSV = "comments_cleaned.csv"
+#input files
+INPUT_CSV = r"./pokeinvesting_comments_2024_entire_tidy.csv"
+OUTPUT_CSV = "2024_comments_cleaned.csv"
 
 def clean_text(text):
     if pd.isna(text):

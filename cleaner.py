@@ -1,14 +1,15 @@
 import pandas as pd
 
 # Input and output file paths
-INPUT_CSV = "test_merged.csv"
-OUTPUT_CSV = "sentiment_test.csv"
+INPUT_CSV = "2024_comments_merged_ner.csv"
+OUTPUT_CSV = "sentiment_comments_2024.csv"
 
 # Columns to remove
 DROP_COLS = [
     "score","ups","downs","is_submitter","stickied","locked","archived",
     "collapsed","collapsed_because_crowd_control","score_hidden","distinguished",
-    "gilded","total_awards_received","permalink","subreddit","subreddit_id","__text__","controversiality"
+    "gilded","total_awards_received","permalink","subreddit","subreddit_id","__text__","controversiality", 
+    "domain","upvote_ratio", "num_comments","is_self", "over_18", "spoiler", "removed_by_category", "row_index"
 ]
 
 def clean_csv(input_path, output_path):
@@ -22,7 +23,7 @@ def clean_csv(input_path, output_path):
     df = df.dropna(subset=["model", "entities"])
     df = df[(df["model"].astype(str).str.strip() != "") & (df["entities"].astype(str).str.strip() != "")]
 
-    # Save cleaned CSV
+    # Save CSV
     df.to_csv(output_path, index=False)
     print(f"Cleaned CSV saved to {output_path} with {len(df)} rows.")
 

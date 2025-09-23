@@ -4,8 +4,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 # Hard-coded input/output
-IN_PATH = Path("pokeinvesting_submissions_2023-06.jsonl")
-OUT_PATH = Path("pokeinvesting_submissions_2023-06_tidy.csv")
+IN_PATH = Path("pokeinvesting_submissions_2022_entire.jsonl")
+OUT_PATH = Path("pokeinvesting_submissions_2022_entire_tidy.csv")
 
 FIELDNAMES = [
     "post_id","created_utc","created_iso","created_date",
